@@ -1,12 +1,13 @@
+# Maintainer: squash0r4ng3 <85198492+squash0r4ng3@users.noreply.github.com>
 # Experimental package; update maintainer identity before AUR submission.
 pkgname=libfprint-elan3125-sigfm
 pkgver=0.5.0beta
-pkgrel=1
+pkgrel=2
 pkgdesc='Experimental native touch fingerprint support for ELAN70A1 / 04F3:3125 (private libfprint SIGFM build)'
 arch=('x86_64')
 url='https://github.com/squash0r4ng3/libfprint-elan3125-sigfm'
 license=('LGPL-2.1-or-later')
-depends=('glibc' 'gcc-libs' 'glib2' 'libgusb' 'libgudev' 'opencv>=5' 'libfprint' 'fprintd')
+depends=('glibc' 'libgcc' 'libstdc++' 'glib2' 'libgusb' 'libgudev' 'opencv>=5' 'libfprint' 'fprintd')
 makedepends=('meson' 'ninja' 'pkgconf' 'glib2-devel' 'doctest' 'git')
 checkdepends=('cairo')
 options=('!lto' '!debug')
